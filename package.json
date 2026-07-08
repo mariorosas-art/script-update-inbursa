@@ -1,0 +1,14 @@
+{
+  "name": "actualizar-asesores-db",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Actualiza la colección users desde asesores.json",
+  "main": "actualizar_asesores_db.js",
+  "scripts": {
+    "start": "node actualizar_asesores_db.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "mongodb": "^4.17.0"
+  }
+}
